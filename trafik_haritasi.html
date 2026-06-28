@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_bb0d1a985b4571b6c389b5d7a8bcadb4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_bb0d1a985b4571b6c389b5d7a8bcadb4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_bb0d1a985b4571b6c389b5d7a8bcadb4 = L.map(
+                "map_bb0d1a985b4571b6c389b5d7a8bcadb4",
+                {
+                    center: [41.00892265, 29.0198476],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a850a5917e932fa770b9f4742968a63b = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a850a5917e932fa770b9f4742968a63b.addTo(map_bb0d1a985b4571b6c389b5d7a8bcadb4);
+        
+    
+            var poly_line_90354f4d6bdd8e82fb5d31e0f0e39589 = L.polyline(
+                [[40.9913565, 29.02469], [40.9919477, 29.024572], [40.9920358, 29.0246344], [40.9925394, 29.0248003], [40.9927593, 29.0248384], [40.9931898, 29.0248795], [40.9939812, 29.0248449], [40.9943968, 29.0248057], [40.9948068, 29.0247408], [40.9955677, 29.0246171], [40.9959464, 29.0246247], [40.9961602, 29.0248439], [40.9963709, 29.0251392], [40.9966196, 29.0255308], [40.9968677, 29.0259576], [40.9975553, 29.0272513], [40.9979313, 29.0280448], [40.9981214, 29.0285056], [41.0022777, 29.0286492], [41.0025709, 29.02838], [41.0027394, 29.0282638], [41.0037842, 29.0274021], [41.0047292, 29.0265989], [41.006151, 29.0253935], [41.0077151, 29.0240675], [41.0090649, 29.0228905], [41.0093763, 29.0226189], [41.0123046, 29.0204511], [41.0123423, 29.0202956], [41.0121535, 29.0198348], [41.0118255, 29.0193686], [41.0118728, 29.0192971], [41.0126705, 29.0181733], [41.0132136, 29.0174624], [41.0133893, 29.017238], [41.0155795, 29.0162407], [41.0159093, 29.0162621], [41.0168348, 29.0163979], [41.0177765, 29.0166893], [41.0186346, 29.0170001], [41.0187952, 29.0167717], [41.0191497, 29.0169073], [41.0205289, 29.0167429], [41.0206724, 29.0166619], [41.0215348, 29.0162456], [41.0216541, 29.0164121], [41.0216919, 29.0165702], [41.0218337, 29.0166414], [41.0218792, 29.0166004], [41.0220458, 29.0163054], [41.0239687, 29.0157882], [41.0252356, 29.0156937], [41.0257422, 29.0156543], [41.0258586, 29.0156235], [41.0259646, 29.0155755], [41.0260693, 29.0155098], [41.0267067, 29.014995]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_bb0d1a985b4571b6c389b5d7a8bcadb4);
+        
+    
+            poly_line_90354f4d6bdd8e82fb5d31e0f0e39589.bindTooltip(
+                `<div>
+                     En Kısa Rota
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9d12fb47f5fa74973af01cfc5ddfbf31 = L.marker(
+                [40.9912955, 29.0245631],
+                {
+}
+            ).addTo(map_bb0d1a985b4571b6c389b5d7a8bcadb4);
+        
+    
+            var icon_679a9a7ae1eb946706ccf081af41577d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0367edf8d65285b907337257cf44548a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27d0296cc69b657aec7c062f14758525 = $(`<div id="html_27d0296cc69b657aec7c062f14758525" style="width: 100.0%; height: 100.0%;">Başlangıç kadıköy</div>`)[0];
+                popup_0367edf8d65285b907337257cf44548a.setContent(html_27d0296cc69b657aec7c062f14758525);
+            
+        
+
+        marker_9d12fb47f5fa74973af01cfc5ddfbf31.bindPopup(popup_0367edf8d65285b907337257cf44548a)
+        ;
+
+        
+    
+    
+                marker_9d12fb47f5fa74973af01cfc5ddfbf31.setIcon(icon_679a9a7ae1eb946706ccf081af41577d);
+            
+    
+            var marker_eb0a5f03b83251306d698999e950c99b = L.marker(
+                [41.0265498, 29.0151321],
+                {
+}
+            ).addTo(map_bb0d1a985b4571b6c389b5d7a8bcadb4);
+        
+    
+            var icon_ef9e52ed80c2a09b0aef2e81dc7ff05f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_14042c85df607ade402561ea2ccb350b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33d7ee25545fb9c72d4052a36761883d = $(`<div id="html_33d7ee25545fb9c72d4052a36761883d" style="width: 100.0%; height: 100.0%;">Bitiş üsküdar</div>`)[0];
+                popup_14042c85df607ade402561ea2ccb350b.setContent(html_33d7ee25545fb9c72d4052a36761883d);
+            
+        
+
+        marker_eb0a5f03b83251306d698999e950c99b.bindPopup(popup_14042c85df607ade402561ea2ccb350b)
+        ;
+
+        
+    
+    
+                marker_eb0a5f03b83251306d698999e950c99b.setIcon(icon_ef9e52ed80c2a09b0aef2e81dc7ff05f);
+            
+    
+            var marker_8574da6b9998ce86b919b7ab5eaa6151 = L.marker(
+                [41.0123423, 29.0202956],
+                {
+}
+            ).addTo(map_bb0d1a985b4571b6c389b5d7a8bcadb4);
+        
+    
+        var popup_1c22599dd5112c8e02521fb23e16f426 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1889fe786e993e12a7ab26e2a3b3de84 = $(`<div id="html_1889fe786e993e12a7ab26e2a3b3de84" style="width: 100.0%; height: 100.0%;">     <h3>Rota Bilgileri</h3>      <b>Başlangıç:</b> kadıköy<br>      <b>Bitiş:</b> üsküdar<br>      <b>Mesafe:</b> 4.73 km<br>      <b>Tahmini Süre:</b> 8.1 dakika     </div>`)[0];
+                popup_1c22599dd5112c8e02521fb23e16f426.setContent(html_1889fe786e993e12a7ab26e2a3b3de84);
+            
+        
+
+        marker_8574da6b9998ce86b919b7ab5eaa6151.bindPopup(popup_1c22599dd5112c8e02521fb23e16f426)
+        ;
+
+        
+    
+</script>
+</html>
